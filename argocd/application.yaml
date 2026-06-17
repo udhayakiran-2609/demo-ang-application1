@@ -1,0 +1,6 @@
+metadata:
+  name: demo-ang-application1
+
+spec:
+  destination:
+    namespace: 

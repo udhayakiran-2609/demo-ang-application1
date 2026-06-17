@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: demo-ang-application1
+  labels:
+    backstage.io/kubernetes-id: demo-ang-application1
+spec:
+  selector:
+    app: demo-ang-application1
+
+  ports:
+  - port: 80
+    targetPort: 80
+
+  type: ClusterIP

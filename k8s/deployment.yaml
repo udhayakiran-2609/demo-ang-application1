@@ -1,0 +1,26 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: demo-ang-application1
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: demo-ang-application1
+
+  template:
+    metadata:
+      labels:
+        app: demo-ang-application1
+
+    spec:
+      containers:
+      - name: demo-ang-application1
+
+        image: asia-south1-docker.pkg.dev/backstage-demo-499507/apps/demo-ang-application1:latest
+
+        ports:
+        - containerPort: 80
